@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Class 11 Microeconomics – Chapter 1 Notes | Study Site</title>
+  <meta name="description" content="Long, exam-style notes for Class 11 Microeconomics – Chapter 1: Introduction to Microeconomics. Clean, responsive study website with table of contents and print view." />
+  <style>
+    :root{
+      --bg: #0b0f14;
+      --panel: #0f141a;
+      --text: #e6eef6;
+      --muted: #a9b6c5;
+      --accent: #5aa5ff;
+      --accent-2: #8dd3ff;
+      --border: #1b2430;
+    }
+    @media (prefers-color-scheme: light){
+      :root{
+        --bg:#f8fafc; --panel:#ffffff; --text:#0f172a; --muted:#475569; --accent:#2563eb; --accent-2:#60a5fa; --border:#e2e8f0;
+      }
+    }
+    html, body { height: 100%; }
+    body{
+      margin:0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+    }
+    .site{ display:grid; grid-template-rows:auto 1fr; min-height:100%; }
+    header{
+      position: sticky; top:0; z-index: 10; background: rgba(15,20,26,0.7); backdrop-filter: blur(8px);
+      border-bottom:1px solid var(--border);
+    }
+    .wrap{ max-width: 1100px; margin:0 auto; padding: 14px 18px; }
+    .brand{ display:flex; gap:12px; align-items:center; }
+    .logo{ width:34px; height:34px; border-radius:10px; background:linear-gradient(135deg, var(--accent), var(--accent-2)); box-shadow: 0 8px 24px rgba(90,165,255,.35); }
+    .title{ font-weight:700; letter-spacing:.2px; }
+    .grid{ display:grid; grid-template-columns: 280px 1fr; gap:22px; max-width:1100px; margin:22px auto; padding: 0 18px 40px; }
+    nav{ position: sticky; top:72px; align-self:start; background:var(--panel); border:1px solid var(--border); border-radius:14px; padding:16px; box-shadow: 0 6px 24px rgba(0,0,0,.12); }
+    nav h3{ margin:6px 0 10px; font-size:14px; text-transform:uppercase; letter-spacing:.08em; color: var(--muted); }
+    .toc{ list-style:none; margin:0; padding:0; display:grid; gap:6px; }
+    .toc a{ display:block; text-decoration:none; color:var(--text); padding:8px 10px; border-radius:10px; border:1px solid transparent; }
+    .toc a:hover{ background: rgba(138,180,255,.1); border-color: var(--border); color: var(--accent-2); }
+    main{ background:var(--panel); border:1px solid var(--border); border-radius:16px; padding: 18px; box-shadow: 0 8px 32px rgba(0,0,0,.12); }
+    main h1{ font-size:26px; line-height:1.25; margin:6px 0 14px; }
+    main h2{ font-size:22px; margin:26px 0 12px; padding-top:10px; border-top: 1px dashed var(--border); }
+    main h3{ font-size:18px; margin:18px 0 8px; }
+    p{ margin: 10px 0; }
+    .note{ background: linear-gradient(180deg, rgba(90,165,255,.12), rgba(90,165,255,.04)); border:1px solid var(--border); border-radius:12px; padding:12px; }
+    .kbd{ display:inline-block; border:1px solid var(--border); padding:0 8px; border-radius:8px; font-size:.9em; background:rgba(255,255,255,.06); }
+    .tag{ display:inline-block; font-size:12px; padding:4px 8px; border:1px solid var(--border); border-radius:999px; color:var(--muted); margin-right:8px; }
+    .callout{ border-left: 3px solid var(--accent); padding: 10px 12px; background: rgba(90,165,255,.08); border-radius: 8px; }
+    .card{ border:1px solid var(--border); border-radius:14px; padding:12px 14px; background: rgba(255,255,255,.02); }
+    .flex{ display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+    .muted{ color: var(--muted); }
+    ul, ol{ padding-left: 20px; }
+    table{ width:100%; border-collapse: collapse; border:1px solid var(--border); border-radius:12px; overflow:hidden; }
+    th, td{ border-bottom:1px solid var(--border); padding:10px 12px; text-align:left; }
+    th{ background: rgba(255,255,255,.04); font-weight:700; }
+    .toolbar{ display:flex; justify-content:space-between; align-items:center; gap:12px; margin: 10px 0 16px; }
+    .search{ flex:1; display:flex; align-items:center; gap:10px; border:1px solid var(--border); border-radius:12px; padding:10px 12px; background: rgba(255,255,255,.03); }
+    .search input{ flex:1; background: transparent; color: var(--text); border:none; outline:none; font-size: 14px; }
+    .btn{ cursor:pointer; border:1px solid var(--border); background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02)); color: var(--text); padding:10px 14px; border-radius:12px; font-weight:600; }
+    .btn:hover{ border-color: rgba(138,180,255,.5); }
+
+    .footer{ max-width:1100px; margin: 0 auto; padding: 8px 18px 32px; color: var(--muted); }
+
+    /* Print styles */
+    @media print{
+      header, nav, .toolbar, .footer{ display:none !important; }
+      body{ background: #fff; color:#000; }
+      main{ border:none; box-shadow:none; }
+      h1, h2, h3{ color:#000; page-break-after: avoid; }
+      a{ color:#000; text-decoration:none; }
+    }
+
+    /* Mobile */
+    @media (max-width: 880px){
+      .grid{ grid-template-columns: 1fr; }
+      nav{ position: relative; top:auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="site">
+    <header>
+      <div class="wrap brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <div class="title">Study Site · Class 11 Microeconomics</div>
+          <div class="muted" style="font-size:13px">Chapter 1: Introduction to Microeconomics</div>
+        </div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <nav aria-label="Table of Contents">
+        <h3>Contents</h3>
+        <ul class="toc">
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#meaning-economics">1. Meaning of Economics</a></li>
+          <li><a href="#meaning-micro">2. Meaning of Microeconomics</a></li>
+          <li><a href="#micro-vs-macro">3. Difference: Micro vs Macro</a></li>
+          <li><a href="#central-problems">4. Central Problems of an Economy</a></li>
+          <li><a href="#economy-types">5. Economy & Its Types</a></li>
+          <li><a href="#positive-normative">6. Positive vs Normative Economics</a></li>
+          <li><a href="#scope">7. Scope of Microeconomics</a></li>
+          <li><a href="#importance">8. Importance of Microeconomics</a></li>
+          <li><a href="#conclusion">Conclusion</a></li>
+        </ul>
+      </nav>
+
+      <main id="content">
+        <div class="toolbar">
+          <div class="search" role="search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 21l-4.35-4.35m1.35-5.65a7 7 0 11-14 0 7 7 0 0114 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <input id="searchInput" type="search" placeholder="Search in notes (e.g., scarcity, demand, price)" aria-label="Search notes" />
+          </div>
+          <button class="btn" id="printBtn" title="Print or Save as PDF">🖨️ Print / Save PDF</button>
+        </div>
+
+        <section id="overview" class="card">
+          <h1>Class 11 – Microeconomics<br/>Chapter 1: Introduction to Microeconomics</h1>
+          <p><span class="tag">Long Notes</span> <span class="tag">Exam Ready</span> <span class="tag">CBSE / ISC compatible</span></p>
+          <p class="note"><strong>Quick Idea:</strong> Economics studies human choices under scarcity. <em>Microeconomics</em> focuses on individual units (consumer, firm, market). This chapter builds the base for the rest of your course.</p>
+        </section>
+
+        <section id="meaning-economics">
+          <h2>1. Meaning of Economics</h2>
+          <p>Economics is a social science that studies how people, businesses, and governments make choices to use their <strong>scarce resources</strong> in order to satisfy their <strong>unlimited wants</strong>. Because resources are limited and can be used in alternative ways, individuals and societies must decide what to choose and what to forgo.</p>
+          <p><strong>Definition (Lionel Robbins):</strong> “Economics is the science which studies human behaviour as a relationship between ends and scarce means which have alternative uses.”</p>
+          <p>Thus, economics revolves around three pillars: <em>scarcity of resources</em>, <em>unlimited wants</em>, and the <em>problem of choice</em>.</p>
+        </section>
+
+        <section id="meaning-micro">
+          <h2>2. Meaning of Microeconomics</h2>
+          <p>The word “micro” comes from the Greek <em>mikros</em> meaning “small.” Microeconomics studies the economic behaviour of <strong>individual units</strong> such as a consumer, a producer, a household, a firm, or a single market. It examines how these units make decisions about consumption, production, and pricing under conditions of scarcity.</p>
+          <p><strong>Examples:</strong></p>
+          <ul>
+            <li>Why does the demand for ice cream increase in summer?</li>
+            <li>Why does a firm produce more when the market price of its product rises?</li>
+          </ul>
+          <p>In short, microeconomics looks at the <em>parts</em> of the economy rather than the economy as a whole.</p>
+        </section>
+
+        <section id="micro-vs-macro">
+          <h2>3. Difference between Microeconomics and Macroeconomics</h2>
+          <div class="callout"><strong>Micro</strong> = small units (consumer, firm, market). <strong>Macro</strong> = economy-wide totals (GDP, inflation, unemployment).</div>
+          <table aria-label="Micro vs Macro table">
+            <thead>
+              <tr><th>Basis</th><th>Microeconomics</th><th>Macroeconomics</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Meaning</td><td>Studies individual economic units like a consumer, firm, or industry.</td><td>Studies the economy as a whole.</td></tr>
+              <tr><td>Scope</td><td>Individual demand, supply, cost, and price.</td><td>National income, employment, inflation, growth.</td></tr>
+              <tr><td>Price Study</td><td>Price of one good; factor payments (wages, rent, interest, profit).</td><td>General price level and its changes (inflation/deflation).</td></tr>
+              <tr><td>Examples</td><td>Why the price of tea increases?</td><td>Why inflation rises in the country?</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section id="central-problems">
+          <h2>4. Central Problems of an Economy</h2>
+          <p>Because resources are scarce and have alternative uses, every economy must answer three central questions:</p>
+          <h3>(a) What to produce?</h3>
+          <p>Decide the type and quantity of goods and services. For instance, the trade-off between producing consumer goods (food, clothing) and capital goods (machines, tools). In wartime, more resources may be devoted to weapons; in peacetime, to consumer goods.</p>
+          <h3>(b) How to produce?</h3>
+          <p>Choose between techniques of production:</p>
+          <ul>
+            <li><strong>Labour-intensive</strong>: more workers, fewer machines (common in labour-rich countries like India).</li>
+            <li><strong>Capital-intensive</strong>: more machines, fewer workers (common in capital-rich countries like the USA).</li>
+          </ul>
+          <h3>(c) For whom to produce?</h3>
+          <p>Determine the distribution of output among different groups in society. Should goods be produced mainly for the rich or for the poor? This involves decisions on income and wealth distribution.</p>
+        </section>
+
+        <section id="economy-types">
+          <h2>5. Economy &amp; Its Types</h2>
+          <p>An <strong>economy</strong> is the system by which people of a country earn their living—covering production, distribution, and consumption of goods and services.</p>
+          <ol>
+            <li><strong>Capitalist Economy</strong>
+              <ul>
+                <li>Ownership and control: private individuals.</li>
+                <li>Prices: determined by demand and supply.</li>
+                <li>Example: United States of America.</li>
+              </ul>
+            </li>
+            <li><strong>Socialist Economy</strong>
+              <ul>
+                <li>Ownership and control: government.</li>
+                <li>Decisions: what, how, and for whom—set by the state.</li>
+                <li>Examples: North Korea, former USSR.</li>
+              </ul>
+            </li>
+            <li><strong>Mixed Economy</strong>
+              <ul>
+                <li>Ownership: both private sector and government.</li>
+                <li>Some sectors left to markets; others regulated or run by the state.</li>
+                <li>Example: India.</li>
+              </ul>
+            </li>
+          </ol>
+        </section>
+
+        <section id="positive-normative">
+          <h2>6. Positive and Normative Economics</h2>
+          <p><strong>Positive Economics</strong> deals with facts—it describes <em>what is</em>. Example: “The unemployment rate in India is 7%.”</p>
+          <p><strong>Normative Economics</strong> deals with opinions and value judgments—it prescribes <em>what ought to be</em>. Example: “The government should reduce unemployment.”</p>
+          <p class="callout">Think of it this way: Positive = diagnosis, Normative = prescription.</p>
+        </section>
+
+        <section id="scope">
+          <h2>7. Scope of Microeconomics</h2>
+          <ul>
+            <li>Theory of demand and consumer behaviour.</li>
+            <li>Theory of production and cost.</li>
+            <li>Price determination of goods and services.</li>
+            <li>Price determination of factors of production (wages, rent, interest, profit).</li>
+            <li>Welfare economics (efficiency and equity in allocation of resources).</li>
+          </ul>
+        </section>
+
+        <section id="importance">
+          <h2>8. Importance of Microeconomics</h2>
+          <ol>
+            <li>Explains the working of individual markets.</li>
+            <li>Helps producers in decisions regarding output and pricing.</li>
+            <li>Guides government policy on taxes, subsidies, and regulation.</li>
+            <li>Leads to efficient allocation of scarce resources.</li>
+            <li>Forms the base for welfare analysis.</li>
+          </ol>
+        </section>
+
+        <section id="conclusion" class="card">
+          <h2>Conclusion</h2>
+          <p>Microeconomics explains how households, firms, and individual markets function under scarcity. It is foundational for understanding broader macroeconomic outcomes and for sound decision-making by consumers, businesses, and policymakers.</p>
+        </section>
+      </main>
+    </div>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Study Site • Built with ❤️ for Class 11 Commerce students.</p>
+    </footer>
+  </div>
+
+  <script>
+    // Smooth scroll for TOC links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const id = a.getAttribute('href');
+        const el = document.querySelector(id);
+        if(el){ e.preventDefault(); el.scrollIntoView({behavior:'smooth', block:'start'}); }
+      })
+    });
+
+    // Simple in-page search filter
+    const input = document.getElementById('searchInput');
+    const sections = Array.from(document.querySelectorAll('main section'));
+    input.addEventListener('input', () => {
+      const q = input.value.toLowerCase().trim();
+      sections.forEach(sec => {
+        if(!q){ sec.style.outline = 'none'; sec.style.opacity = 1; sec.hidden = false; return; }
+        const text = sec.innerText.toLowerCase();
+        const match = text.includes(q);
+        sec.hidden = !match;
+        sec.style.opacity = match ? 1 : 0.4;
+        sec.style.outline = match ? '2px dashed var(--border)' : 'none';
+      });
+    });
+
+    // Print
+    document.getElementById('printBtn').addEventListener('click', () => window.print());
+
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
